@@ -102,6 +102,10 @@ São 128 testes divididos em 9 fases: configuração, motor, resiliência, sess�
 - Deixar os testes que dependem de tempo menos sensíveis à velocidade da máquina.
 - Oferecer suporte a Linux e macOS.
 
+## Licença
+
+[MIT](LICENSE).
+
 ## Autoria
 
 Desenvolvido por **Juliano (JuCesar-Oli)**.
@@ -110,4 +114,4 @@ Desenvolvido por **Juliano (JuCesar-Oli)**.
 
 ## 🇺🇸 In English
 
-**Scheduled, deterministic web automation** built with Node.js and Playwright. You describe a task as a list of steps (YAML or a visual editor), and a custom scheduler runs it in a real browser on the days and times you choose. It handles missed runs, duplicate prevention and safe retries. Every step is logged with a screenshot, and you get reports and remote commands through a Telegram bot and a password-protected web panel. There is no AI involved: if a selector does not match, it stops and warns you. **Stack:** Playwright, SQLite (better-sqlite3), Luxon, Zod, grammY and Fastify. **Tests:** 128 tests with `node:test` against a local fake site.
+**Scheduled, deterministic web automation** built with Node.js and Playwright. You describe a task as a list of steps (YAML or a visual editor), and a custom scheduler runs it in a real browser on the days and times you choose. It handles missed runs, duplicate prevention and safe retries. Every step is logged with a screenshot, and you get reports and remote commands through a Telegram bot and a password-protected web panel. There is no AI involved: if a selector does not match, it stops and warns you. **Stack:** Playwright, SQLite (better-sqlite3), Luxon, Zod, grammY and Fastify. **Tests:** 128 tests with `node:test` against a local fake site. MIT licensed.

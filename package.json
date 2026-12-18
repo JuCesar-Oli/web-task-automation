@@ -4,6 +4,7 @@
   "description": "Scheduled, deterministic web automation with Playwright, SQLite, Telegram and a web panel",
   "type": "module",
   "private": true,
+  "license": "MIT",
   "engines": {
     "node": ">=22"
   },
