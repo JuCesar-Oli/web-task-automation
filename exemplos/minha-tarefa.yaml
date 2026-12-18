@@ -1,0 +1,32 @@
+nome: Minha tarefa diária
+url: https://exemplo.com
+
+agenda:
+  dias: [seg, ter, qua, qui, sex]
+  horarios: ["08:00"]
+  fuso: America/Sao_Paulo
+  # inicio: 2026-12-15
+  # fim: 2027-06-30
+
+login:
+  deslogado_se: { url_contem: "/login" }
+
+limites:
+  timeout_etapa_ms: 30000
+  tentativas: 3
+
+etapas:
+  - acao: abrir_url
+  - acao: aguardar_elemento
+    seletor: "#botao-inicial"
+  - acao: clicar
+    seletor: "#botao-inicial"
+    confirmar_com: { elemento: "#confirmar" }
+  - acao: clicar
+    seletor: "#confirmar"
+    perigosa: true
+    ja_concluido_se: { texto: "Operação realizada" }
+  - acao: verificar_texto
+    texto: "Operação realizada"
+
+sucesso_se: { texto: "Operação realizada" }

@@ -1,0 +1,28 @@
+# Demonstração com o site falso local. Antes, rode em outro terminal: npm run site-demo
+nome: Demo local
+url: http://127.0.0.1:4321/fluxo
+agenda:
+  dias: [seg, ter, qua, qui, sex]
+  horarios: ["08:00"]
+navegador:
+  visivel: true
+etapas:
+  - acao: abrir_url
+  - acao: aguardar_elemento
+    seletor: "#botao-inicial"
+  - acao: clicar
+    seletor: "#botao-inicial"
+    confirmar_com: { elemento: "#confirmar" }
+  - acao: preencher
+    seletor: "#nome"
+    valor: "Teste"
+  - acao: selecionar
+    seletor: "#cor"
+    valor: "Vermelho"
+  - acao: clicar
+    seletor: "#confirmar"
+    perigosa: true
+    ja_concluido_se: { texto: "Operação realizada" }
+  - acao: verificar_texto
+    texto: "Operação realizada"
+sucesso_se: { texto: "Operação realizada" }

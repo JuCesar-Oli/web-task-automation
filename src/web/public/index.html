@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automações</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+  <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#/">⚙️ Automações</a>
+    <nav>
+      <a href="#/" data-nav="painel">Painel</a>
+      <a href="#/historico" data-nav="historico">Histórico</a>
+    </nav>
+    <div class="topo-dir">
+      <span id="indicador-execucao" class="indicador" hidden></span>
+      <button id="botao-sair" class="botao fantasma pequeno" hidden>Sair</button>
+    </div>
+  </header>
+  <main id="conteudo" aria-live="polite"></main>
+  <div id="avisos" class="avisos" aria-live="polite"></div>
+  <dialog id="dialogo"></dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

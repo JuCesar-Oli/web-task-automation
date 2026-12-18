@@ -1,0 +1,21 @@
+# Demonstração de sessão com o site falso local (rode antes: npm run site-demo).
+# 1) npm run cli -- sessao "Demo login"   → 🔒 deslogado
+# 2) npm run cli -- login "Demo login"    → clique em Entrar na janela que abrir
+# 3) npm run cli -- sessao "Demo login"   → ✅ logado (o perfil lembrou)
+nome: Demo login
+url: http://127.0.0.1:4321/protegida
+agenda:
+  dias: [seg, ter, qua, qui, sex]
+  horarios: ["08:00"]
+login:
+  url_login: http://127.0.0.1:4321/login
+  logado_se: { elemento: "#menu-usuario" }
+  deslogado_se: { url_contem: "/login" }
+etapas:
+  - acao: abrir_url
+  - acao: verificar_login
+  - acao: clicar
+    seletor: "#acao"
+    perigosa: true
+    ja_concluido_se: { texto: "Feito" }
+sucesso_se: { texto: "Feito" }

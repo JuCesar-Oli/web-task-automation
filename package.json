@@ -1,0 +1,29 @@
+{
+  "name": "web-task-automation",
+  "version": "0.1.0",
+  "description": "Scheduled, deterministic web automation with Playwright, SQLite, Telegram and a web panel",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "cli": "node src/cli.js",
+    "site-demo": "node tests/site-demo.js",
+    "start": "node src/index.js",
+    "inicio-automatico": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/instalar-inicio-automatico.ps1",
+    "remover-inicio-automatico": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/remover-inicio-automatico.ps1",
+    "criar-exe": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/criar-exe.ps1"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "better-sqlite3": "^13.2.0",
+    "fastify": "^5.12.8",
+    "grammy": "^1.48.0",
+    "luxon": "^3.7.2",
+    "playwright": "^1.65.2",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  }
+}
